@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BT Music Remote</string>
+    <string name="accessibility_desc">Lets BT Music Remote tap the "Allow" button on the Bluetooth-enable system dialog so it can turn Bluetooth back on automatically.</string>
+</resources>
